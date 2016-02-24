@@ -1,4 +1,4 @@
-You can find these examples the Arduino IDE examples menu under "NeoPixelBus by Makuna".
+You can find these examples in the Arduino IDE examples menu under "NeoPixelBus by Makuna".
  
 # NeoPixelTest
 This is a good place to start and make sure your pixels work.  

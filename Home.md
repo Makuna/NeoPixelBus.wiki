@@ -14,7 +14,6 @@ This is an Arduino Library that supports sending out data to update a series of 
 ## [Examples](https://github.com/Makuna/NeoPixelBus/wiki/Examples)
 There are several examples that will help you get started.  They range from simple to complex and are always a good reference.
 
-# Objects exposed
 ## [NeoPixelBus object](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object)
 This object will be used to set colors on the pixels.  When constructed a "feature" and a "method" object must be supplied to define which pixels you are using and how they are updated.  
 

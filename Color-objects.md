@@ -4,7 +4,7 @@ There are several color objects that can be used to define and blend colors.  Wh
 This represents a color as RGB model and exposes useful methods to manipulate colors.  This is the native color used and is the most efficient.  
 The color components are Red, Green, and Blue.
 
-# [RgbwColor object](https://github.com/Makuna/NeoPixelBus/blob/V2Beta/src/RgbwColor.h)
+# [RgbwColor object](https://github.com/Makuna/NeoPixelBus/wiki/RgbwColor-object-API)
 This represents a color as RGBW model and exposes useful methods to manipulate colors.  This is the native color used and is the most efficient with a NeoPixelBus defined wit NeoRgbwFeature.  
 The color components are Red, Green, Blue, and White.  
 This can only be used with NeoPixelBus that was declared with a four element color feature like NeoRgbwFeature.

@@ -1,6 +1,6 @@
 (under construction)  
 
-[NeoPixelAnimator object API]()  
+[NeoPixelAnimator object API](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelAnimator-object-API)  
 
 The NeoPixelAnimator manages the timing and lifetime for animations.  It does not provide specific animations effects, as these are varied and specific to the application and left for you to create.  
 

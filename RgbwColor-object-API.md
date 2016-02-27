@@ -35,7 +35,7 @@ CAUTION:  The R,G,B,W members are not initialized and may not be consistent unti
 ## Methods
 ### uint8_t CalculateBrightness();
 CalculateBrightness will calculate the overall brightness.  
-NOTE: For color objects with only W set, it will return W.  For color objects with W set to zero this is a simple linear brightness.  For color objects with values in W and another color component, the overall brightness is an equal mix of the color components and the W.
+NOTE: For color objects with only W set, it will return W.  For color objects with W set to zero this is a simple linear brightness.  For color objects with values in W and another color component, the overall brightness is the brighter of the color components and the W.
 
 ### void Darken(uint8_t delta);
 Darken will adjust the color by the given delta toward black.  

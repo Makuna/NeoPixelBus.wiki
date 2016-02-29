@@ -3,7 +3,7 @@ _**(please excuse the mess, this Wiki is still under construction)**_
 [Please see the FAQ for common questions and answers](https://github.com/Makuna/NeoPixelBus/wiki/FAQ).
 
 # Overview
-This is an Arduino Library that supports sending out data to update a series of color smart LEDs commonly known as NeoPixels.  This Wiki is for V2 of the library, which replaces all previous different versions and branches.  V2 now resides in master branch.
+This is an Arduino Library that supports sending out data to update a series of color smart LEDs commonly known as NeoPixels.  This Wiki is for V2 of the library, which replaces all previous different versions and branches.  V2 now resides in the master branch.
 
 ## Supported Platforms
 * AVR 8 bit Arduino

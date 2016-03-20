@@ -70,3 +70,5 @@ This manages the timing and lifetime for animations.  It supplements the NeoPixe
 ## [NeoGamma object](https://github.com/Makuna/NeoPixelBus/wiki/NeoGamma-object)
 The human eye perceives light levels differently than what the NeoPixels show. NeoPixels brightness levels are very linear so this object will convert them to the nonlinear so that what you see is what you expected.
 
+## [Matrix Panels Support](https://github.com/Makuna/NeoPixelBus/wiki/Matrix-Panels-Support)
+Some of the newest forms of NeoPixels are the matrix panels, coming in 8x8, 16x8, and larger.  The NeoTopology, NeoTiles, and NeoMosaic object with the help of the layout objects provide an easy (x,y) access to the pixels.

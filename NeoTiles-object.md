@@ -18,7 +18,7 @@ NeoTiles <RowMajorAlternatingLayout, ColumnMajorAlternatingLayout> tiles(
 
 ...
 strip.SetPixelColor(tiles.Map(4, 5), RgbColor(16,16,98));
-tiles.Map(x, y)
+
 ```
 
 Using the NeoPixelsTilesDump.ino sample, the following are some example layouts.

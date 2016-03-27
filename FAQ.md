@@ -9,3 +9,5 @@
 + [How can I convert Hsl to Rgb and/or just set the colors with Hsl?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%234)
 
 + [How fast can I update my NeoPixels?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%235)
+
++ [Is there a way to specify a color using a color wheel?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%236)

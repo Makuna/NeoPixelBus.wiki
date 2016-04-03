@@ -24,7 +24,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 * SK6812rgb and SK6812rgbw (three and four channel pixels that have the extra white LED in them)
 * All one wire RGB pixels that use a the same transport as any of the above.
 
-## [Projects based on this library](https://github.com/Makuna/NeoPixelBus/wiki/Testimonials)
+## [Projects based on this library](https://github.com/Makuna/NeoPixelBus/wiki/Project-References)
 Here are a few of the projects that use this library.  They can often be a great source so you don't have to reinvent the wheel.  They maybe just the inspiration you need to make your project.  
 
 ## [Smaller Code](https://github.com/Makuna/NeoPixelBus/wiki/Smaller-Code)

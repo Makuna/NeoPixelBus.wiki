@@ -11,3 +11,5 @@
 + [How fast can I update my NeoPixels?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%235)
 
 + [Is there a way to specify a color using a color wheel?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%236)
+
++ [How many pixels does this library support?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%237)

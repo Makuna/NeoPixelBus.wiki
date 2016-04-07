@@ -1,77 +1,99 @@
 # Constructors
-## NeoPixelBus\<FEATURE, METHOD\>(uint16_t countPixels, uint8_t pin) 
+### NeoPixelBus\<FEATURE, METHOD\>(uint16_t countPixels, uint8_t pin) 
 This will define the object with the given Feature and Method, and construct it to handle the countPixels on the given pin.  
 countPixels - The number of pixels on the physical bus.  This is limited primarily by memory to contain a buffer for them.  Some Methods (ex. NeoEsp8266Dma800KbpsMethod) require more buffer than others and you should refer to their documentation.  
 pin - The output pin to use.  Note that some platforms and Methods restrict the Pin and thus will ignore this parameter.  On Esp8266, Neo800KbpsMethod is the same as NeoEsp8266Dma800KbpsMethod; which has the restriction of using GPIO3 pin only and thus it will ignore this parameter.
 
 # Methods
-## void Begin()
+### void Begin()
 This will initialize the NeoPixelBus and prepare it for use.  Call this first within Setup().
 
-## void Show()
+### void Show()
 This will try to send the pixel information to the physical pixels.  If there has been no change since the last time it was called, nothing will be sent.  
 Due to the hardware protocol, if you call this quickly after the last time it was called, it may wait up to 50us extra.  
 Based upon the Method used, sometimes this may take some time before it returns depending on the number of pixels.  300 pixel strip can take 9ms to send the data.  The more pixels, the longer it takes, the less pixels, the quicker it can send them.
 
-## bool CanShow()
+### bool CanShow()
 This will return true if enough time has passed since the last time Show() was called.  This also means that calling Show() will not cause any undue waiting.  
 Normally, you really shouldn't worry about this as either you have enough other things in your sketch to process, or you have so little you don't care if Show() waits.
 
-## bool IsDirty()
+### bool IsDirty()
 This will return true if SetPixelColor() was called since the last time Show() was called.  It will also return true if the Dirty() method was called.
 
-## void Dirty()
+### void Dirty()
 This will force the internal state to think that SetPixelColor() was called.  This is handy if you modify the pixel buffer directly using the Pixels() method below.
 
-## void ResetDirty()
+### void ResetDirty()
 This will force the internal state to think that Show() has happened and there is nothing new to send.
 
-## uint8_t* Pixels()
+### uint8_t* Pixels()
 This will return a pointer to the internal buffer of pixels.  See PixelsSize() and PixelSize() to understand how large this buffer is and how its laid out.
 
-## size_t PixelsSize()
+### size_t PixelsSize()
 This will return the number of bytes of the internal buffer that calling Pixels() returns.
 
-## size_t PixelSize()
+### size_t PixelSize()
 This will return the number of bytes that a single pixel requires, as defined by the Feature given when the NeoPixelBus object was created.
 
-## uint16_t PixelCount()
+### uint16_t PixelCount()
 This will return the number pixels the NeoPixelBus manages.  This value was passed in to the NeoPixelBus object when it was created.
 
-## void SetPixelColor(uint16_t indexPixel, ColorObject color)
+### void SetPixelColor(uint16_t indexPixel, ColorObject color)
 This will set the color for the given pixel.  
 indexPixel - the pixel number  
 color - a color object to use, RgbColor, HslColor, and HsbColor will all work and if the NeoPixelBus object was created with the NeoRgbwFeature the RgbwColor will also work.
 
-## ColorObject GetPixelColor(uint16_t indexPixel)
+### ColorObject GetPixelColor(uint16_t indexPixel)
 This will return the color for the given pixel.
 indexPixel - the pixel number
 <return>, a color object,  RgbColor, HslColor, HsbColor, and RgbwColor will all work .
 
-## void ClearTo(ColorObject color)
-This will clear all pixels to the given color.
+### void ClearTo(ColorObject color)
+This will clear all pixels to the given color.  
 color - a color object to use, RgbColor, HslColor, and HsbColor will all work and if the NeoPixelBus object was created with the NeoRgbwFeature the RgbwColor will also work.
 
-## void RotateLeft(uint16_t rotationCount, uint16_t first = 0, uint16_t last = 0xffff)
-This will rotate all the pixels in the given range by given number of pixels.  The pixels on the left will wrap around to the right side.  
-rotationCount - the number of pixels to rotate left.  
-first - (optional) the first pixel to include in the rotation.  
-last - (optional) the last pixel to include in the rotation.  
+### void ClearTo(ColorObject color, uint16_t first, uint16_t last)
+This will clear all pixels from first to last to the given color.  
+color - a color object to use, RgbColor, HslColor, and HsbColor will all work and if the NeoPixelBus object was created with the NeoRgbwFeature the RgbwColor will also work.  
+first - the index to the first pixel to start clearing  
+last - the index to the last pixel that will be cleared  
 
-## void ShiftLeft(uint16_t shiftCount, uint16_t first = 0, uint16_t last = 0xffff)
-This will shift all the pixels in the given range by given number of pixels.  The first `shiftCount` pixels on right will be left alone.  
+### void RotateLeft(uint16_t rotationCount)
+This will rotate all the pixels by the given number of pixels.  The pixels on the left will wrap around to the right side.  
+rotationCount - the number of pixels to rotate left. 
+
+### void RotateLeft(uint16_t rotationCount, uint16_t first, uint16_t last)
+This will rotate all the pixels in the given range by the given number of pixels.  The pixels on the left will wrap around to the right side.  
+rotationCount - the number of pixels to rotate left.  
+first - the first pixel to include in the rotation.  
+last - the last pixel to include in the rotation.  
+
+### void ShiftLeft(uint16_t shiftCount)
+This will shift all the pixels by the given number of pixels.  The first `shiftCount` pixels on right will be left alone.  
 shiftCount - the number of pixels to shift left.  
-first - (optional) the first pixel to include in the shift.  
-last - (optional) the last pixel to include in the shift.  
 
-## void RotateRight(uint16_t rotationCount, uint16_t first = 0, uint16_t last = 0xffff)
-This will rotate all the pixels in the given range by given number of pixels.  The pixels on the right will wrap around to the left side.  
+### void ShiftLeft(uint16_t shiftCount, uint16_t first, uint16_t last)
+This will shift all the pixels in the given range by the given number of pixels.  The first `shiftCount` pixels on right will be left alone.  
+shiftCount - the number of pixels to shift left.  
+first - the first pixel to include in the shift.  
+last - the last pixel to include in the shift.  
+
+### void RotateRight(uint16_t rotationCount)
+This will rotate all the pixels by the given number of pixels.  The pixels on the right will wrap around to the left side.  
 rotationCount - the number of pixels to rotate left.  
-first - (optional) the first pixel to include in the rotation.  
-last - (optional) the last pixel to include in the rotation.  
 
-## void ShiftRight(uint16_t shiftCount, uint16_t first = 0, uint16_t last = 0xffff)
-This will shift all the pixels in the given range by given number of pixels.  The first `shiftCount` pixels on left will be left alone.  
+### void RotateRight(uint16_t rotationCount, uint16_t first, uint16_t last)
+This will rotate all the pixels in the given range by the given number of pixels.  The pixels on the right will wrap around to the left side.  
+rotationCount - the number of pixels to rotate left.  
+first - the first pixel to include in the rotation.  
+last - the last pixel to include in the rotation.  
+
+### void ShiftRight(uint16_t shiftCount)
+This will shift all the pixels by the given number of pixels.  The first `shiftCount` pixels on left will be left alone.  
 shiftCount - the number of pixels to shift right.  
-first - (optional) the first pixel to include in the shift.  
-last - (optional) the last pixel to include in the shift.  
+
+### void ShiftRight(uint16_t shiftCount, uint16_t first, uint16_t last)
+This will shift all the pixels in the given range by the given number of pixels.  The first `shiftCount` pixels on left will be left alone.  
+shiftCount - the number of pixels to shift right.  
+first - the first pixel to include in the shift.  
+last - the last pixel to include in the shift.  

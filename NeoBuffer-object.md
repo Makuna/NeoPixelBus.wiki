@@ -26,3 +26,7 @@ NeoBuffer<NeoBufferProgmemMethod<NeoGrbwFeature>> image(myImageWidth, myImageHei
 ```
 
 ## How to render the image to NeoPixelBus
+### Rendering to a string of pixels
+
+### Rendering to a matrix of pixels
+

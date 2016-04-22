@@ -26,4 +26,4 @@
  * [NeoMosaic](https://github.com/Makuna/NeoPixelBus/wiki/Matrix-Panels-Support#neomosaic)
 + [Raster Image Support](https://github.com/Makuna/NeoPixelBus/wiki/Raster-Image-Support)
  * [NeoBuffer API](https://github.com/Makuna/NeoPixelBus/wiki/NeoBuffer-object-API)
- * [NeoVerticalSpriteSheet](https://github.com/Makuna/NeoPixelBus/wiki/NeoVerticalSpriteSheet-object-API)
+ * [NeoVerticalSpriteSheet API](https://github.com/Makuna/NeoPixelBus/wiki/NeoVerticalSpriteSheet-object-API)

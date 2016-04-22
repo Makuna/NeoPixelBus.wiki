@@ -13,6 +13,7 @@ This is an Arduino Library that supports sending out data to update a series of 
 
 Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices) guide before connecting your NeoPixels, it will save you a lot of time and effort.
 
+[Just want to see the API Reference?](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) 
 
 ## Supported Platforms
 * AVR 8 bit Arduino

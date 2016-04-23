@@ -1,6 +1,5 @@
 + [Home](https://github.com/Makuna/NeoPixelBus/wiki)
 + [FAQ](https://github.com/Makuna/NeoPixelBus/wiki/FAQ)
-+ [API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference)
 + [Examples](https://github.com/Makuna/NeoPixelBus/wiki/Examples)
 + [NeoPixelBus object](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object)
  * [NeoPixeBus API](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object-API)

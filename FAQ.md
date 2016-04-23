@@ -13,3 +13,5 @@
 + [How many pixels does this library support?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%237)
 
 + [I want to have my sketch do other important work like networking; how do I use your library with other features?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%238)
+
++ [Other libraries have a method to dim all the pixels with one call. Is there a way to do this?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%239)

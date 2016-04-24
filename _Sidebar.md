@@ -19,4 +19,5 @@
 + [Raster Image Support](https://github.com/Makuna/NeoPixelBus/wiki/Raster-Image-Support)
  * [NeoBuffer API](https://github.com/Makuna/NeoPixelBus/wiki/NeoBuffer-object-API)
  * [NeoVerticalSpriteSheet API](https://github.com/Makuna/NeoPixelBus/wiki/NeoVerticalSpriteSheet-object-API)
+ * [NeoBitmapFile API](https://github.com/Makuna/NeoPixelBus/wiki/NeoBitmapFile-object-API)
 + [Examples](https://github.com/Makuna/NeoPixelBus/wiki/Examples)

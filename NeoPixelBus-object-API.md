@@ -1,7 +1,7 @@
 # Constructors
 ### NeoPixelBus\<FEATURE, METHOD\>(uint16_t countPixels, uint8_t pin) 
 This will define the object with the given Feature and Method, and construct it to handle the countPixels on the given pin.  
-_countPixels_ - The number of pixels on the physical bus.  This is limited primarily by memory to contain a buffer for them.  Some Methods (ex. NeoEsp8266Dma800KbpsMethod) require more buffer than others and you should refer to their documentation.  
+_countPixels_ - The number of pixels on the physical bus.  This is limited primarily by memory to contain a buffer for them.    
 _pin_ - The output pin to use.  Note that some platforms and Methods restrict the Pin and thus this constructor should not be used on them.  On Esp8266 use the constructor that omits the pin.
 
 ### NeoPixelBus\<FEATURE, METHOD\>(uint16_t countPixels) 

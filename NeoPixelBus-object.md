@@ -49,14 +49,14 @@ A three element color in the order of Blue, Green, and then Red.  Used only with
 
 ## DotStarLbgrFeature
 Similar to the DotStarBgrFeature, except that it exposes the DotStar feature of a "luminance" value of 0-31.  This will require the use of the RgbwColor object and the W element must be set to provide a luminance override on the pixel.  
-NOTE:  Use of any luminance other than 31 will cause the update rate on the LEDs to lowered, and thus not useful for POV displays.
+NOTE:  Use of any luminance other than 31 will cause the update rate on the LEDs to be slowed, and thus not useful for POV displays.
 
 ## DotStarGrbFeature
 A three element color in the order of Green, Red, and then Blue.  Used only with DotStar methods.  
 
 ## DotStarLgrbFeature
 Similar to the DotStarGrbFeature, except that it exposes the DotStar feature of a "luminance" value of 0-31.  This will require the use of the RgbwColor object and the W element must be set to provide a luminance override on the pixel.
-NOTE:  Use of any luminance other than 31 will cause the update rate on the LEDs to lowered, and thus not useful for POV displays. 
+NOTE:  Use of any luminance other than 31 will cause the update rate on the LEDs to be slowed, and thus not useful for POV displays. 
 
 # Neo Methods
 These platform methods will define "how" the pixels are updated.  While primarily used to define how fast the data is sent out to support older pixels; for the Esp8266 it also defines the several methods required based on different form factors due to pin restrictions and exposed pins on the boards.  

@@ -6,7 +6,7 @@ For quick questions jump on Gitter and ask away.
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Makuna/NeoPixelBus?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 # Overview
-This is an Arduino Library that supports sending out data to update a series of color "smart LEDs" commonly known as NeoPixels.  
+This is an Arduino Library that supports sending out data to update a series of color "smart LEDs" commonly known as NeoPixels and/or DotStars.  
 
 
 [Please see the FAQ for common questions and answers](https://github.com/Makuna/NeoPixelBus/wiki/FAQ).  
@@ -14,6 +14,10 @@ This is an Arduino Library that supports sending out data to update a series of 
 Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices) guide before connecting your NeoPixels, it will save you a lot of time and effort.
 
 [Just want to see the API Reference?](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) 
+
+## Latest Features (September 1st, 2016)
+* DotStar (APA102) support.
+* HslColor and HsbColor now includes a Bilinear blend methods.
 
 ## Latest Features (July 3rd, 2016)
 * [NeoEsp8266AsyncUart800KbpsMethod](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#neoesp8266asyncuart800kbpsmethod) - This Esp8266 specific method uses the UART interrupt to read from a secondary buffer to send the data to the NeoPixels. It requires very little CPU overhead but does require an extra buffer similar to the Dma method.
@@ -28,7 +32,9 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 ## Supported Pixels
 * WS2811 & WS2812
 * SK6812rgb and SK6812rgbw (three and four channel pixels that have the extra white LED in them)
-* All one wire RGB pixels that use a the same transport as any of the above.
+* APA102
+* All one and two wire RGB pixels that use the same transport as any of the above.
+
 
 ## [Projects based on this library](https://github.com/Makuna/NeoPixelBus/wiki/Project-References)
 Here are a few of the projects that use this library.  They can often be a great source so you don't have to reinvent the wheel.  They maybe just the inspiration you need to make your project.  

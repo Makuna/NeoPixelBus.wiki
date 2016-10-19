@@ -14,4 +14,7 @@ Link: [github: psy0rz/ledanim] (https://github.com/psy0rz/ledanim) Animation web
 
 Control your leds via a simple webinterface and even create new animations in javascript. Also has an online animation repository you can choose from.
 
+Online demo url: http://rawgit.com/psy0rz/ledanim/master/web/public_html/index.html
+
+
 ### (add your project here)

@@ -8,4 +8,9 @@ A full project write-up of a Network Time Protocol (NTP) clock using NeoPixels!
 Link: [github: sticilface/Melvanimate](https://github.com/sticilface/Melvanimate)  
 Animation lib for Neopixels on ESP8266 Arduino IDE
 
+### Ledanim
+
+Link: [github: psy0rz/ledanim] (https://github.com/psy0rz/ledanim)
+Animation web-interface for ESP8266. Control your leds via a simple webinterface and even create new animations in javascript. Also has an online animation repository you can choose from.
+
 ### (add your project here)

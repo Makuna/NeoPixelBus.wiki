@@ -5,7 +5,7 @@ This represents a color as RGB model and exposes useful methods to manipulate co
 The color components are Red, Green, and Blue.
 
 # [RgbwColor object](https://github.com/Makuna/NeoPixelBus/wiki/RgbwColor-object-API)
-This represents a color as RGBW model and exposes useful methods to manipulate colors.  This is the native color used and is the most efficient with a NeoPixelBus defined wit NeoRgbwFeature.  
+This represents a color as RGBW model and exposes useful methods to manipulate colors.  This is the native color used and is the most efficient with a NeoPixelBus defined with NeoRgbwFeature.  
 The color components are Red, Green, Blue, and White.  
 This can only be used with NeoPixelBus that was declared with a four element color feature like NeoRgbwFeature.
 

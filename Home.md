@@ -15,6 +15,9 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 
 [Just want to see the API Reference?](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) 
 
+## Latest Features (November 9th, 2016)
+* DotStar (APA102) hardware SPI method now runs significantly faster.  Five times faster on ESP8266 and twice as fast on AVR.
+
 ## Latest Features (September 1st, 2016)
 * DotStar (APA102) support.
 * HslColor and HsbColor now includes a Bilinear blend methods.

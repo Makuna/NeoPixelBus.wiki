@@ -15,6 +15,9 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 
 [Just want to see the API Reference?](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) 
 
+## Latest Features (December 11th, 2016)
+* NeoPixelBrightnessBus - supports applying an overall brightness to the entire strip.
+
 ## Latest Features (November 9th, 2016)
 * DotStar (APA102) hardware SPI method now runs significantly faster.  Five times faster on ESP8266 and twice as fast on AVR.
 

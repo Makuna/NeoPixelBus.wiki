@@ -1,5 +1,9 @@
 ## Below you will find references to projects that use this library. 
 
+### 
+Link: [github: jakeloggins/Clod-sketch-library](https://github.com/jakeloggins/Clod-sketch-library/blob/master/Clod%20Christmas%20Tree%20Tutorial.md)
+Animate and control a strand of NeoPixels with an ESP8266 microcontroller and a Raspberry Pi using MQTT.
+
 ### Craig and Heather NeoPixel LED NTP Clock
 Link: [craigandheather.net](http://www.craigandheather.net/celeledclock2.html)  
 A full project write-up of a Network Time Protocol (NTP) clock using NeoPixels!

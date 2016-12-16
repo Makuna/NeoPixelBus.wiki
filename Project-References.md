@@ -1,6 +1,6 @@
 ## Below you will find references to projects that use this library. 
 
-### 
+### Clod Christmas Tree
 Link: [github: jakeloggins/Clod-sketch-library](https://github.com/jakeloggins/Clod-sketch-library/blob/master/Clod%20Christmas%20Tree%20Tutorial.md)
 Animate and control a strand of NeoPixels with an ESP8266 microcontroller and a Raspberry Pi using MQTT.
 

@@ -32,7 +32,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 
 ## Supported Platforms
 * AVR 8 bit Arduino
-* Esp8266 (ESP-01 must use NeoEsp8266UartMethod due to pin restrictions)
+* Esp8266
 * Most Arm based Arduinos.
 
 ## Supported Pixels

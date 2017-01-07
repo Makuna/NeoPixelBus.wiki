@@ -1,1 +1,2 @@
-## [Topography Templates](https://github.com/Makuna/NeoPixelBus/wiki/Topography-Templates)
+## [Spiral Topography](https://github.com/Makuna/NeoPixelBus/wiki/Spiral-Topography)
+The included topography system assumes a Cartesian coordinate system.  This doesn't help if you use concentric rings of NeoPixels. This section will talk about how to implement a spiral topography that will replace the current topography and work within the design goals of this library.

@@ -68,3 +68,6 @@ Some of the newest forms of NeoPixels are the matrix panels, coming in 8x8, 16x8
 
 ## [Raster Image Support](https://github.com/Makuna/NeoPixelBus/wiki/Raster-Image-Support)
 There is a series of objects that help manage images and render them onto the strip.  This makes it easy to work in paint programs and have that translate into your NeoPixel projects.  
+
+## [Advanced Topics and Tutorials](https://github.com/Makuna/NeoPixelBus/wiki/Advanced-Topics-Tutorials)
+A series of tutorials and discussions on advanced topics.  These include details on custom topography templates and animation techniques.

@@ -70,6 +70,16 @@ On the Esp8266 using this Method has a Pin restriction. Please review [NeoEsp826
 ## Neo400KbpsMethod
 Same as Neo800KbpsMethod but running at the older and slower data rate.  
 
+## NeoEsp32BitBang800KbpsMethod
+The NeoEsp32BitBang800KbpsMethod is the underlying method that gets used if you use Neo800KbpsMethod on Esp32 platforms.  There should be no need to use it directly.  
+
+NeoEsp32BitBang800KbpsMethod supports any available pin below 32.  
+This method uses only the CPU to send data to the NeoPixels.  
+
+## NeoEsp32BitBang400KbpsMethod
+Same as NeoEsp32BitBang800KbpsMethod but running at the older and slower data rate.  
+The NeoEsp32400KbpsMethod is the underlying method that gets used if you use Neo400KbpsMethod on Esp32 platforms.  There should be no need to use it directly.  
+
 ## NeoEsp8266Dma800KbpsMethod
 The NeoEsp8266Dma800KbpsMethod is the underlying method that gets used if you use Neo800KbpsMethod on Esp8266 platforms.  There should be no need to use it directly.  
 

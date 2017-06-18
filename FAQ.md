@@ -1,4 +1,4 @@
-+ [When am running a sketch that updates the pixels quickly, they flash or only some pixels light up](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%230)
++ [I am running a sketch that updates the pixels quickly, but they flash or only some pixels light up](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%230)
 
 + [I have connected up my Esp8266 and nothing is shown and the Pin doesn't have any output.  Using the NeoEsp8266BitBangMethod works fine though.](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%231)
 

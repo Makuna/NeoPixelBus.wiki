@@ -1,4 +1,4 @@
-### How do store a reference to the NeoPixelBus in another class?
+### How do I store a reference to the NeoPixelBus in another class?
 
 Since the NeoPixelBus is a template class; you can't just store a reference to it using older models.  But there are two ways to accomplish this.
 
@@ -10,13 +10,11 @@ typedef  NeoPixelBus<NeoGrbFeature, Neo800KbpsMethod>  NeoPixelBusType;
 
 NeoPixelBusType strip(4, 2);
 
-// example class using a reference; requires all code to be in the include
-template<typename T_PIXEL_METHOD> class PixelRef
-{
+// example template class using a reference; requires all code to be in the include
+template<typename T_PIXEL_METHOD> class PixelRef {
   public:
   PixelRef(T_PIXEL_METHOD& pixelStrip) :
     _strip(pixelStrip) {
-      
     }
 
   void Draw() {

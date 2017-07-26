@@ -63,14 +63,12 @@ template<typename T_PIXEL_METHOD> class PixelRef {
 
 PixelRef<NeoPixelBusType> myPixelRef(strip);
 
-void setup()
-{
+void setup() {
     strip.Begin();
     strip.Show();
 }
 
-void loop()
-{
+void loop() {
     myPixelRef.Draw();
 }
 ```

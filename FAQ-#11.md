@@ -10,7 +10,7 @@ typedef  NeoPixelBus<NeoGrbFeature, Neo800KbpsMethod>  NeoPixelBusType;
 
 NeoPixelBusType strip(4, 2);
 
-// example template class using a reference; requires all code to be in the include
+// example template class using a reference
 template<typename T_PIXEL_METHOD> class PixelRef {
   public:
   PixelRef(T_PIXEL_METHOD& pixelStrip) :

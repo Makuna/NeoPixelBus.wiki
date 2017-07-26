@@ -20,4 +20,4 @@
 
 + [On my Esp8266 when I flash the sketch the LEDs light up, is this normal?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%2310)
 
-+ [How do store a reference to the NeoPixelBus in another class?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%2311)
++ [How do I store a reference to the NeoPixelBus in another class?](https://github.com/Makuna/NeoPixelBus/wiki/FAQ-%2311)

@@ -20,5 +20,8 @@ Control your leds via a simple webinterface and even create new animations in ja
 
 Online demo url: http://rawgit.com/psy0rz/ledanim/master/web/public_html/index.html
 
+### ESP8266HueEmulator 
+Link: [github: probonopd/ESP8266HueEmulator](https://github.com/probonopd/ESP8266HueEmulator)  
+Emulate a Philips Hue bridge running on an ESP8266 using the Arduino IDE
 
 ### (add your project here)

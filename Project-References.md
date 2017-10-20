@@ -24,4 +24,8 @@ Online demo url: http://rawgit.com/psy0rz/ledanim/master/web/public_html/index.h
 Link: [github: probonopd/ESP8266HueEmulator](https://github.com/probonopd/ESP8266HueEmulator)  
 Emulate a Philips Hue bridge running on an ESP8266 using the Arduino IDE
 
+###  easyMesh
+Link: [github: Coopdis/easyMesh](https://github.com/Coopdis/easyMesh)  
+Library to create a simple mesh network on Arduino/esp8266
+
 ### (add your project here)

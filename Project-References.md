@@ -24,4 +24,13 @@ Online demo url: http://rawgit.com/psy0rz/ledanim/master/web/public_html/index.h
 Link: [github: probonopd/ESP8266HueEmulator](https://github.com/probonopd/ESP8266HueEmulator)  
 Emulate a Philips Hue bridge running on an ESP8266 using the Arduino IDE
 
+### NeoAnimationFX 
+Link: [github: debsahu/NeoAnimationFX](https://github.com/debsahu/NeoAnimationFX)  
+A wrapper library for NeoPixelBus that borrows code from WS2812FX
+
+### McLighting
+Link: [github: toblum/McLighting](https://github.com/toblum/McLighting)
+
+McLighting (the multi-client lighting gadget) is a very cheap internet-controllable lighting solution based on the famous ESP8266 microcontroller and WS2811/2812 led strips. It features a self-hosted responsive web-interface, a REST-API and a websocket connector. Has an option to use NeoAnimationFX.
+
 ### (add your project here)

@@ -71,14 +71,14 @@ These platform methods will define "how" the pixels are updated.  While primaril
 ## Neo800KbpsMethod
 The Neo800KbpsMethod is the standard one to use with most Arduino boards.  
 It will automatically pick board specific defaults and this should be the one used unless otherwise needed.  
-On the Esp8266 using this Method has a Pin restriction. Please review [NeoEsp8266Dma800KbpsMethod](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#neoesp8266dma800kbpsmethod) below for details.
+On the Esp8266 using this Method has a Pin restriction. Please review [NeoEsp8266Dma800KbpsMethod](https://github.com/Makuna/NeoPixelBus/wiki/ESP8266-NeoMethods#neoesp8266dma800kbpsmethod) below for details.
 
 ## Neo400KbpsMethod
 Same as Neo800KbpsMethod but running at the older and slower data rate.  
 
 ## NeoWs2813Method
 The NeoWs2813Method primarily expands the delay time to support these new chips.  It is fully compatible with Ws2812 and some newer Ws2812b chips may require this method.  
-On the Esp8266 using this Method has a Pin restriction. Please review [NeoEsp8266DmaWs2813Method](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#neoesp8266dmaws2813method) below for details.
+On the Esp8266 using this Method has a Pin restriction. Please review [NeoEsp8266DmaWs2813Method](https://github.com/Makuna/NeoPixelBus/wiki/ESP8266-NeoMethods#neoesp8266dmaws2813method) below for details.
 
 ## Platform specific
 In most cases the above should be all the methods you need to use for all platforms.  In a few cases, there are alternative methods that are useful to use on some platforms.  Below are links to the platform specific methods.

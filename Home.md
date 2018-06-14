@@ -18,11 +18,8 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 [The API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) will just give you details of objects and methods available to you.
 
 ## Latest Features 
-### (June 18th, 2017)
-* Ws2813 support (and newer Ws2812b may require this)
-### (April 5th, 2017)
-* Esp32 now supported!  The current default method is a bit bang method.  Hardware support coming soon.  
-* Reorganized the examples to make a less cluttered menu.  
+### (June 13th, 2018)
+* Esp32 now supported with hardware.  
 
 ## Supported Platforms
 * AVR 8 bit Arduino

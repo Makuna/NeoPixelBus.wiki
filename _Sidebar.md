@@ -2,6 +2,7 @@
 + [FAQ](https://github.com/Makuna/NeoPixelBus/wiki/FAQ)  
 + [NeoPixelBus object](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object)  
     * [NeoPixelBus API](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object-API)  
+    * [NeoFeatures](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#neo-features)
 + [NeoPixelBrightnessBus object](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBrightnessBus-object)  
     * [NeoPixelBrightnessBus API](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBrightnessBus-object-API)  
 + [Color objects](https://github.com/Makuna/NeoPixelBus/wiki/Color-objects)  

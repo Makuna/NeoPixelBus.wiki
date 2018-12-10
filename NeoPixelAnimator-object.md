@@ -98,6 +98,7 @@ The following equations have a more circular shape to the curve.  They have a mu
 * CircularIn  
 * CircularOut  
 * CircularInOut  
+![](https://github.com/Makuna/NeoPixelBus/blob/master/extras/curves/circular.png)
 
 This easing equation is specific to animating through a gamma corrected color.  
 * Gamma

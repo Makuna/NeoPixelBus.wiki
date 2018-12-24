@@ -2,11 +2,11 @@
 There are two pieces to this question really.  One is how much time does it take to send the data to the NeoPixels.  And the other is how fast can your code provide the next set of changes so they can be sent.
 
 #### How much time does it take to send the data to the NeoPixels?
-The wire protocol takes  1.25us per bit.  If you are using a 3 element Rgb LEDs, that's 30us per pixel. Add 50us latch between updates, and a little overhead of about 100us, and this should be what to expect.  
+The wire protocol takes  1.25us per bit.  If you are using a 3 element Rgb LEDs, that's 30us per pixel. Add 300us latch between updates, and a little overhead of about 100us, and this should be what to expect.  
 For 4 element Rgbw LEDs,  its 40us per pixel.
 ```
-   RGB microseconds = pixelcount x 30 + 50 + 100
-   RGBW microseconds = pixelcount x 40 + 50 + 100
+   RGB microseconds = pixelcount x 30 + 300 + 100
+   RGBW microseconds = pixelcount x 40 + 300 + 100
 ```
 Depending on the "method" used to send this data, the actual time the CPU takes will vary greatly.  
 For most platforms, the CPU will be doing the work.  So the cpu will consume time to do all the work except for the latching. So you end up with...

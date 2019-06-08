@@ -33,4 +33,9 @@ Link: [github: toblum/McLighting](https://github.com/toblum/McLighting)
 
 McLighting (the multi-client lighting gadget) is a very cheap internet-controllable lighting solution based on the famous ESP8266 microcontroller and WS2811/2812 led strips. It features a self-hosted responsive web-interface, a REST-API and a websocket connector. Has an option to use NeoAnimationFX.
 
+### ESP32 Command Station
+Link: [atanisoft.github.io/ESP32CommandStation](https://atanisoft.github.io/ESP32CommandStation/)
+
+ESP32 Command Station is an open-source hardware and software Command Station for the operation of DCC-equipped model railroads.
+
 ### (add your project here)

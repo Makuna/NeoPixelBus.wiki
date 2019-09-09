@@ -35,7 +35,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 * APA102 (DotStars)
 * All one and two wire RGB pixels that use the same transport as any of the above.
 
-## [Using this library in a comercial product](https://github.com/Makuna/NeoPixelBus/wiki/Library-ComercialUse)  
+## [Using this library in a comercial product](https://github.com/Makuna/NeoPixelBus/wiki/Library-Comercial-Use)  
 Using this Library with its current license is tricky.  But it can be accomplished.  
 
 ## [Library Comparisons](https://github.com/Makuna/NeoPixelBus/wiki/Library-Comparisons)

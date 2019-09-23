@@ -36,6 +36,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 * WS2811, WS2812, WS2812b, WS2813, APA 106, SK6812, & LC8812 (NeoPixels)
 * RGB and RGBW (in various color order)
 * APA102 (DotStars)
+* LPD8806
 * All one and two wire RGB pixels that use the same transport as any of the above.
 
 ## [Using this library in a proprietary application](https://github.com/Makuna/NeoPixelBus/wiki/Library-Comercial-Use)  

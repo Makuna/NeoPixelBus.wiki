@@ -19,7 +19,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 
 ## Latest Features 
 ### (September 23rd, 2019)
-* APD8806 support
+* LPD8806 support
 
 ### (September 1st, 2019)
 * APA 106 support

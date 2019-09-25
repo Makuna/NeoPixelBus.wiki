@@ -18,8 +18,9 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 [The API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) will just give you details of objects and methods available to you.
 
 ## Latest Features 
-### (September 23rd, 2019)
-* LPD8806 support
+### (September 25th, 2019)
+* LPD8806 support  
+* NeoPixelSegmentBus - series of seven segment displays driven by WS2811s
 
 ### (September 1st, 2019)
 * APA 106 support

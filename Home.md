@@ -18,6 +18,9 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 [The API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) will just give you details of objects and methods available to you.
 
 ## Latest Features 
+### (December 9th, 2019)
+* Nano 33 BLE hardware async support
+
 ### (October 17th, 2019)
 * Inverted signal support, makes it easy for a cheap and simple level shifter 
 * Ws2811 specific method
@@ -35,7 +38,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 
 ## Supported Platforms
 * AVR 8 bit Arduino
-* Esp8266 & Esp32 in hardware
+* Esp8266, Esp32, Nano 33 BLE in hardware
 * Most Arm based Arduinos.
 
 ## Supported Pixels

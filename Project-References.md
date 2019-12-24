@@ -38,4 +38,9 @@ Link: [atanisoft.github.io/ESP32CommandStation](https://atanisoft.github.io/ESP3
 
 ESP32 Command Station is an open-source hardware and software Command Station for the operation of DCC-equipped model railroads.
 
+### ImagePainting
+Link: [github: jbreizh/ImagePainting](https://github.com/jbreizh/ImagePainting)
+
+LigthPainting on an ESP8266 via wifi.
+
 ### (add your project here)

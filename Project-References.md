@@ -43,4 +43,9 @@ Link: [github: jbreizh/ImagePainting](https://github.com/jbreizh/ImagePainting)
 
 LigthPainting on an ESP8266 via wifi.
 
+### LedPixelController
+Link: [github: jspiva/LedPixelController](https://github.com/jspiva/LedPixelController)
+
+ESP8266 unicast E1.31 to WS2811/WS2812 WiFi controller, output up to 1360 pixels (8 ports/universes, 170 pixels per port, 4080 channels)
+
 ### (add your project here)

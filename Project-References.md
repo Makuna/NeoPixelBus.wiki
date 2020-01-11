@@ -48,4 +48,9 @@ Link: [github: jspiva/LedPixelController](https://github.com/jspiva/LedPixelCont
 
 ESP8266 unicast E1.31 to WS2811/WS2812 WiFi controller, output up to 1360 pixels (8 ports/universes, 170 pixels per port, 4080 channels)
 
+### Model Railroad Signal Controller
+Link: [github: milangupta1/ModelRailroad](https://github.com/milangupta1/ModelRailroad)
+
+PC based config software and MkrZero based controller to drive Model Railroad signalling. Supports a wide array of signal types and special effects. 
+
 ### (add your project here)

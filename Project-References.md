@@ -53,4 +53,10 @@ Link: [github: milangupta1/ModelRailroad](https://github.com/milangupta1/ModelRa
 
 PC based config software and MkrZero based controller to drive Model Railroad signalling. Supports a wide array of signal types and special effects. 
 
+### DIY: Alexa Echo Wall Clock Cum Infinity Mirror
+Link: [https://openplatform.xyz/Openhab_Alexa_Echo_Wall_Clock.html](https://openplatform.xyz/Openhab_Alexa_Echo_Wall_Clock.html)
+
+Infinity Mirror, NTP wall clock, Alexa integrated Timer countdowns, Animated Alarms, Reminders, Smart Color Light.
+20 colorful LED animations.  
+
 ### (add your project here)

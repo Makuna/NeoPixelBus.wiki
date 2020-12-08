@@ -31,10 +31,10 @@ This is used with DotStars only using the `DotStartSpiMethod` only.  Defining th
 ### void Show()
 This will try to send the pixel information to the physical pixels.  If there has been no change since the last time it was called, nothing will be sent.  
 Due to the hardware protocol, if you call this quickly after the last time it was called, it may wait up to 50us extra.  
-Based upon the Method used, sometimes this may take some time before it returns depending on the number of pixels.  300 pixel strip can take 9ms to send the data.  The more pixels, the longer it takes, the less pixels, the quicker it can send them.
+Based upon the Method used, sometimes this may take some time before it returns depending on the number of pixels or it may return almost immediately.  If the method defined for the bus uses hardware, it will return quickly and send the data asynchronously.  Otherwise, 300 pixel strip can take 9ms to send the data.  The more pixels, the longer it takes, the less pixels, the quicker it can send them.
 
 ### bool CanShow()
-This will return true if enough time has passed since the last time Show() was called.  This also means that calling Show() will not cause any undue waiting.  
+This will return true if enough time has passed since the last time Show() was called.  This also means that calling Show() will not cause any undue waiting.  If the method for the defined bus is hardware that sends asynchronously, them call CanShow() will let you know if it has finished sending the data from the last Show().  
 Normally, you really shouldn't worry about this as either you have enough other things in your sketch to process, or you have so little you don't care if Show() waits.
 
 ### bool IsDirty()

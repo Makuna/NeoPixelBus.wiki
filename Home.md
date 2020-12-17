@@ -4,7 +4,7 @@ Please consider donating to the cause.
 
 For quick questions and support:  
 * [Try the new Github Discussions](https://github.com/Makuna/NeoPixelBus/discussions)  
-* [Discord NeoPixelBus](https://discord.com/channels/789177382221119519/789177382221119521)
+* [Discord NeoPixelBus Invitation](https://discord.gg/gjsxR6gb) or if you are already a member of [Discord Server NeoPixelBus](https://discord.com/channels/789177382221119519/789177382221119521)
 * Or jump on Gitter   
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Makuna/NeoPixelBus?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 

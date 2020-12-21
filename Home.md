@@ -39,7 +39,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 * Esp32 RMT Ch6 now the default on Esp32 platform (due to bug in i2s in core)
 
 ### (September 25th, 2019)
-* LPD8806 support  
+* LPD8806 support (also HD107s)  
 * NeoPixelSegmentBus - series of seven segment displays driven by WS2811s
 
 ### (September 1st, 2019)
@@ -58,7 +58,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 * RGB and RGBW (in various color order)
 * APA102 (DotStars)
 * SK9822
-* LPD8806
+* LPD8806 (HD107s)
 * WS2801
 * P9813
 * All one and two wire RGB pixels that use the same transport as any of the above.

@@ -8,6 +8,12 @@ For quick questions and support:
 * Or jump on Gitter   
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Makuna/NeoPixelBus?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
+# A Note On Wiki Accuracy
+This library has a ton of features; while a great amount of effort has been spent on creating and maintaining this Wiki; it maybe become out of date in parts.  If you find something incorrect, update it or make a note in this section at least.  
+### Items to be addressed:
+*  The new NeoPixelBus_Channel is not documented yet
+*  The new SPI dynamic speed features are not documented yet
+
 # Overview
 This is an Arduino Library that supports sending out data to update a series of color "smart LEDs" commonly known as NeoPixels and/or DotStars.  
 

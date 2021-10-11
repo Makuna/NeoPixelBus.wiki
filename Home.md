@@ -27,6 +27,9 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 [The API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) will just give you details of objects and methods available to you.
 
 ## Latest Features  
+### (October 10th, 2021)
+* UCS8903 (RGB) & UCS8904 (RGBW) LEDs support
+
 ### (June 13th, 2021)  
 * ESP32C3 supported
 * ESP8266 Arduino Board support v3 release supported (work around in place for IRAM attribute GCC bug)

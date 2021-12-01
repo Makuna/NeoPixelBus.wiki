@@ -11,6 +11,7 @@ For quick questions and support:
 # A Note On Wiki Accuracy
 This library has a ton of features; while a great amount of effort has been spent on creating and maintaining this Wiki; it maybe become out of date in parts.  If you find something incorrect, update it or make a note in this section at least.  
 ### Items to be addressed:
+*  QuickStart guide needs to be finished
 *  The new NeoPixelBus_Channel is not documented yet
 *  The new SPI dynamic speed features are not documented yet
 *  LPD8806 & LPD8803 features and methods are not documented yet  

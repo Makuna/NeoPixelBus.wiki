@@ -13,6 +13,10 @@ This library has a ton of features; while a great amount of effort has been spen
 ### Items to be addressed:
 *  The new NeoPixelBus_Channel is not documented yet
 *  The new SPI dynamic speed features are not documented yet
+*  LPD8806 & LPD8803 features and methods are not documented yet  
+*  P9813 features and methods are not documented yet
+*  TM1914 features are not documented yet
+*  NeoSegmentBus, features and methods are not documented yet
 
 # Overview
 This is an Arduino Library that supports sending out data to update a series of color "smart LEDs" commonly known as NeoPixels and/or DotStars.  

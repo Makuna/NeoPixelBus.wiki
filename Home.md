@@ -9,7 +9,7 @@ For quick questions and support:
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Makuna/NeoPixelBus?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 # A Note On Wiki Accuracy
-This library has a ton of features; while a great amount of effort has been spent on creating and maintaining this Wiki; it maybe become out of date in parts.  If you find something incorrect, update it or make a note in this section at least.  
+This library has a ton of features; while a great amount of effort has been spent on creating and maintaining this Wiki; it may become out of date in parts.  If you find something incorrect, update it or make a note in this section at least.  
 ### Items to be addressed:
 *  QuickStart guide needs to be finished
 *  The new NeoPixelBus_Channel is not documented yet

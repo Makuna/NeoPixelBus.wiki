@@ -59,4 +59,9 @@ Link: [https://openplatform.xyz/Openhab_Alexa_Echo_Wall_Clock.html](https://open
 Infinity Mirror, NTP wall clock, Alexa integrated Timer countdowns, Animated Alarms, Reminders, Smart Color Light.
 20 colorful LED animations.  
 
+### ESP32 Cyberclock
+Link [https://github.com/somebox/esp32-cyberclock](https://github.com/somebox/esp32-cyberclock)
+
+ESP32-based clock using 2.3" 7-segment digits, and bling-bling LEDs, OLED, etc.  
+
 ### (add your project here)

@@ -64,4 +64,11 @@ Link [https://github.com/somebox/esp32-cyberclock](https://github.com/somebox/es
 
 ESP32-based clock using 2.3" 7-segment digits, and bling-bling LEDs, OLED, etc.  
 
+### Luciferin 
+Link [https://github.com/sblantipodi/firefly_luciferin](https://github.com/sblantipodi/firefly_luciferin)  
+
+[Firefly Luciferin](https://github.com/sblantipodi/firefly_luciferin) is a Java Fast Screen Capture PC software designed for the
+[Glow Worm Luciferin](https://github.com/sblantipodi/glow_worm_luciferin) firmware,  
+the combination of these software create the perfect Bias Lighting and Ambient Light system for PC.
+
 ### (add your project here)

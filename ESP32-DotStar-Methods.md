@@ -1,5 +1,3 @@
-# ESP32 Spi DotStar Methods
-
 These methods all use DMA behind the scenes for async transfer, and most of the SPI buses support multiple pin outputs. Here is a summary of available buses and their supported bit width:
 
 | MCU         | Spi1        | Spi2           | Spi3        |

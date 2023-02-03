@@ -21,7 +21,7 @@ This library has a ton of features; while a great amount of effort has been spen
 *  UCS8903 (RGB) & UCS8904 (RGBW), features and methods are not documented yet
 *  DMX512 and WS2821 features and methods are not documented yet
 *  SM168xx features and methods are not documented yet
-
+*  ESP32 I2S x8/x16 parallel methods are not documented yet, but an example exists
 
 # Overview
 This is an Arduino Library that supports sending out data to update a series of color "smart LEDs" commonly known as NeoPixels and/or DotStars.  

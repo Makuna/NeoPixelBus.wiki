@@ -36,6 +36,10 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 [The API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) will just give you details of objects and methods available to you.
 
 ## Latest Features  
+### (February 9th, 2023)  
+- Gamma Table method supports 16 bit color elements  
+- Bug fixes  
+
 ### (February 2nd, 2023)
 - ESP32/ESP32S2 I2S x8/x16 Parallel channel support
 - LGT8F328P support (32mhz AVR)

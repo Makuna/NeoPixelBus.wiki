@@ -22,6 +22,7 @@ This library has a ton of features; while a great amount of effort has been spen
 *  DMX512 and WS2821 features and methods are not documented yet
 *  SM168xx features and methods are not documented yet
 *  ESP32 I2S x8/x16 parallel methods are not documented yet, but an example exists
+*  Color objects API entries for compare methods are missing  
 
 # Overview
 This is an Arduino Library that supports sending out data to update a series of color "smart LEDs" commonly known as NeoPixels and/or DotStars.  

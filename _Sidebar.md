@@ -6,6 +6,8 @@
     * [Neo Methods](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#neo-methods)  
     * [DotStar Features](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#dotstar-features)  
     * [DotStar Methods](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBus-object#dotstar-methods)  
++ [NeoPixelBusLg object](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBusLg-object)
+    * [NeoPixelBusLg API](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBusLg-object-API)
 + [ (DEPRECATED) NeoPixelBrightnessBus object](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBrightnessBus-object)  
     * [ (DEPRECATED) NeoPixelBrightnessBus API](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBrightnessBus-object-API)  
 + [Color objects](https://github.com/Makuna/NeoPixelBus/wiki/Color-objects)  

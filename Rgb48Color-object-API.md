@@ -101,3 +101,10 @@ This will blend between four colors by the amount defined by 2d weighting values
 > * _c11_ - lower right quadrant color  
 > * _x_ - unit value (0.0 - 1.0) that defines the blend progress in horizontal space  
 > * _y_ - unit value (0.0 - 1.0) that defines the blend progress in vertical space  
+
+## Operators
+### uint16_t operator[](size_t idx)
+The index operator allows accessing the R, G, and B properties using an index.  There are both read only and read write versions.
+```
+   uint16_t green = color[1];
+```

@@ -1,4 +1,4 @@
-Below you will find the list of Neo Methods.  They should only be used with Neo Features.  While an attempt has been made to keep this list up to date, new features may not be listed.  
+Below you will find the list of Neo Methods.  They should only be used with Neo Features.  While an attempt has been made to keep this list up to date, new methods may not be listed.  
 
 ## Neo800KbpsMethod
 The Neo800KbpsMethod _was_ the standard one to use with most Arduino boards and for most NeoPixel LED models.  

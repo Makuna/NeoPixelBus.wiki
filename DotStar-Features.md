@@ -1,4 +1,4 @@
-Below you will find the list of DotStar Features. While an attempt has been made to keep this list up to date, new features may not be listed.  
+Below you will find the list of DotStar Features. They should only be used with DotStar methods.  While an attempt has been made to keep this list up to date, new features may not be listed.  
 
 ### DotStarBgrFeature
 A three element color in the order of Blue, Green, and then Red.  Used only with DotStar methods.

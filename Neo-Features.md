@@ -1,4 +1,4 @@
-Below you will find the list of Neo Features.  While an attempt has been made to keep this list up to date, new features may not be listed.  
+Below you will find the list of Neo Features.  They should only be used with Neo Methods.  While an attempt has been made to keep this list up to date, new features may not be listed.  
 
 ## NeoGrbFeature
 A three element color in the order of Green, Red, and then Blue. The most common three element format.  This is used for SK6812(grb), WS2811, and WS2812.

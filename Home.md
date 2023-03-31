@@ -14,13 +14,12 @@ This library has a ton of features; while a great amount of effort has been spen
 *  QuickStart guide needs to be finished
 *  The new NeoPixelBus_Channel is not documented yet
 *  The new SPI dynamic speed features are not documented yet
-*  LPD8806 & LPD8803 features and methods are not documented yet  
-*  P9813 features and methods are not documented yet
-*  TM1914 features are not documented yet
-*  NeoSegmentBus, features and methods are not documented yet
-*  UCS8903 (RGB) & UCS8904 (RGBW), features and methods are not documented yet
-*  DMX512 and WS2821 features and methods are not documented yet
-*  SM168xx features and methods are not documented yet
+*  LPD8806 & LPD8803 methods are not documented yet  
+*  P9813 methods are not documented yet
+*  NeoSegmentBus, methods are not documented yet
+*  UCS8903 (RGB) & UCS8904 (RGBW), methods are not documented yet
+*  DMX512 and WS2821 methods are not documented yet
+*  SM168xx methods are not documented yet
 *  ESP32 I2S x8/x16 parallel methods are not documented yet, but an example exists
 *  Color objects API entries for compare methods are missing  
 

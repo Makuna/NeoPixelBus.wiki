@@ -14,9 +14,7 @@ This library has a ton of features; while a great amount of effort has been spen
 *  QuickStart guide needs to be finished
 *  The new NeoPixelBus_Channel is not documented yet
 *  NeoSegmentBus, methods are not documented yet
-*  UCS8903 (RGB) & UCS8904 (RGBW), methods are not documented yet
 *  DMX512 and WS2821 methods are not documented yet
-*  SM168xx methods are not documented yet
 *  Color objects API entries for compare methods are missing  
 
 # Overview

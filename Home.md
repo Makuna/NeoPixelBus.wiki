@@ -13,9 +13,6 @@ This library has a ton of features; while a great amount of effort has been spen
 ### Items to be addressed:
 *  QuickStart guide needs to be finished
 *  The new NeoPixelBus_Channel is not documented yet
-*  The new SPI dynamic speed features are not documented yet
-*  LPD8806 & LPD8803 methods are not documented yet  
-*  P9813 methods are not documented yet
 *  NeoSegmentBus, methods are not documented yet
 *  UCS8903 (RGB) & UCS8904 (RGBW), methods are not documented yet
 *  DMX512 and WS2821 methods are not documented yet

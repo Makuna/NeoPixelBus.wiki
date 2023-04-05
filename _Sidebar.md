@@ -9,6 +9,8 @@
     * [T_GAMMA](https://github.com/Makuna/NeoPixelBus/wiki/T_GAMMA)
 + [ (DEPRECATED) NeoPixelBrightnessBus object](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBrightnessBus-object)  
     * [ (DEPRECATED) NeoPixelBrightnessBus API](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelBrightnessBus-object-API)  
++ [NeoPixelSegmentBus](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelSegmentBus-object)
+    * [NeoPixelSegmentBus API](https://github.com/Makuna/NeoPixelBus/wiki/NeoPixelSegmentBus-object-API)
 + [Color objects](https://github.com/Makuna/NeoPixelBus/wiki/Color-objects)  
     * [RgbColor API](https://github.com/Makuna/NeoPixelBus/wiki/RgbColor-object-API)  
     * [RgbwColor API](https://github.com/Makuna/NeoPixelBus/wiki/RgbwColor-object-API)

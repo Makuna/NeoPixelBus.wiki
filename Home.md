@@ -12,7 +12,6 @@ For quick questions and support:
 This library has a ton of features; while a great amount of effort has been spent on creating and maintaining this Wiki; it may become out of date in parts.  If you find something incorrect, update it or make a note in this section at least.  
 ### Items to be addressed:
 *  QuickStart guide needs to be finished
-*  NeoSegmentBus, methods are not documented yet
 *  Color objects API entries for compare methods are missing  
 
 # Overview

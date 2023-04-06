@@ -11,8 +11,7 @@ For quick questions and support:
 # A Note On Wiki Accuracy
 This library has a ton of features; while a great amount of effort has been spent on creating and maintaining this Wiki; it may become out of date in parts.  If you find something incorrect, update it or make a note in this section at least.  
 ### Items to be addressed:
-*  QuickStart guide needs to be finished
-*  Color objects API entries for compare methods are missing  
+*  QuickStart guide needs to be finished 
 
 # Overview
 This is an Arduino Library that supports sending out data to update a series of color "smart LEDs" commonly known as NeoPixels and/or DotStars.  

@@ -1,6 +1,8 @@
+_For those projects that rely on NeoPixelBus, please consider sponsoring my work by using the GitHub Sponsor feature above_.
 
 Please consider donating to the cause.  
 [![Donate](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6AA97KE54UJR4)
+
 
 [Please see the FAQ for common questions and answers](https://github.com/Makuna/NeoPixelBus/wiki/FAQ).  
 

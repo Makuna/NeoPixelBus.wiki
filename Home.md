@@ -22,6 +22,15 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 [The API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) will just give you details of objects and methods available to you.
 
 ## Latest Features  
+### (April 11th, 2023)
+* SM16716 support
+* RGBWxx Color Feature
+* Run-time calculated Gamma Table 
+* Source file reorganization and cleanup
+* ESP8266 DMA Timing Tweaking to remove glitches
+* CIE Lab Gamma Equation
+* Linear blend by uint8_t supported
+
 ### (February 9th, 2023)  
 - Gamma Table method supports 16 bit color elements  
 - Bug fixes  
@@ -31,11 +40,6 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 - LGT8F328P support (32mhz AVR)
 - ESP32-S3 RMT support
 - WS2816
-
-### (March 27th, 2022)
-* SM168xx LED support
-* DMX512 and WS2821 support on ESP8266
-* Gamma correction for RgbwColor, Rgb48Color, Rgb64Color
 
 ## Supported Platforms
 * AVR 8 bit Arduino including LGT8F328P 32Mhz
@@ -63,6 +67,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 * LPD8806
 * WS2801
 * P9813
+* SM16716
 
 ## [Using this library in a proprietary application](https://github.com/Makuna/NeoPixelBus/wiki/Library-Comercial-Use)  
 Using this Library as part of a closed application with its current license is tricky.  But it can be accomplished.

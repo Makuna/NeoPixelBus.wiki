@@ -15,3 +15,5 @@ enum LedSegment
     LedSegment_COUNT
 };
 ```
+
+![segment names](https://en.wikipedia.org/wiki/Seven-segment_display#/media/File:7_Segment_Display_with_Labeled_Segments.svg)

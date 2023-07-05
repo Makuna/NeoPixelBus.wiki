@@ -17,7 +17,7 @@
     * [RgbwwColor API](https://github.com/Makuna/NeoPixelBus/wiki/RgbwwColor-object-API)
     * [Rgb16Color](https://github.com/Makuna/NeoPixelBus/wiki/Rgb16Color-object-API)
     * [Rgb48Color API](https://github.com/Makuna/NeoPixelBus/wiki/Rgb48Color-object-API)
-    * [Rgb64Color API](https://github.com/Makuna/NeoPixelBus/wiki/Rgbw64Color-object-API)
+    * [Rgbw64Color API](https://github.com/Makuna/NeoPixelBus/wiki/Rgbw64Color-object-API)
     * [HtmlColor API](https://github.com/Makuna/NeoPixelBus/wiki/HtmlColor-object-API)
     * [HslColor API](https://github.com/Makuna/NeoPixelBus/wiki/HslColor-object-API)
     * [HsbColor API](https://github.com/Makuna/NeoPixelBus/wiki/HsbColor-object-API)

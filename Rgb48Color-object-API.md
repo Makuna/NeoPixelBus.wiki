@@ -143,3 +143,7 @@ The index operator allows accessing the R, G, and B properties using an index.  
 ```
    uint16_t green = color[1];
 ```
+You can also use the color index constants.  
+```
+   uint16_t green = color[ColorIndexG];
+```

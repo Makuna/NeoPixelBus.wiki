@@ -56,7 +56,7 @@ void loop() {
 // other parts of your code, you set the colors, and show
     if (strip != NULL) { 
         // some arbitrary code
-        for (uint16_t pixel = 0; pixel < strip.PixelCount(); pixel++) {
+        for (uint16_t pixel = 0; pixel < strip->PixelCount(); pixel++) {
             strip->SetPixelColor(pixel, red);
         }
         strip->Show();

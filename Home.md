@@ -24,6 +24,12 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 [The API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) will just give you details of objects and methods available to you.
 
 ## Latest Features  
+### (Nov 7th, 2023)
+* Rgbww80Color (16 bits per color element, RGB with Warmer White and Cooler White)
+* SM16825 chip support (Govee Outdoor Pro)
+* GS1903 on ESP32 chip support
+* Bug Fixes
+
 ### (June 27th, 2023)
 - MBI6033 two wire LED support
 - APA106 (600Kbps) for 16Mhz AVR uC

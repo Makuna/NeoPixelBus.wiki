@@ -64,7 +64,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 * Many Arm based Arduinos.
 
 ## Supported Pixels
-* RGB and RGBW (in various color order and bit depths)
+* RGB, RGBW, RGBWW, and RGBWWW (in various color order and bit depths and channel patterns)
 * All one and two wire RGB pixels that use the same transport as any of the below.  
 
 ### NeoPixels, one data wire

@@ -2,3 +2,6 @@ This library has a ton of features; while a great amount of effort has been spen
 
 ### Items to be addressed:
 *  QuickStart guide needs to be finished 
+*  RP2040 support
+*  TLC59711 support
+*  WS2805 support

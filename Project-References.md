@@ -71,4 +71,9 @@ Link [https://github.com/sblantipodi/firefly_luciferin](https://github.com/sblan
 [Glow Worm Luciferin](https://github.com/sblantipodi/glow_worm_luciferin) firmware,  
 the combination of these software create the perfect Bias Lighting and Ambient Light system for PC.
 
+### WLED  
+Link [https://kno.wled.ge/](https://kno.wled.ge/)  
+
+Full suite of effects and features built on top of NeoPixelBus.  
+
 ### (add your project here)

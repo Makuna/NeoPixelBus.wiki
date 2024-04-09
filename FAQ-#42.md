@@ -7,4 +7,4 @@
 the combination of these software projects create the perfect Bias Lighting and Ambient Light system for PC.  Bulit on top of NeoPixelBus.  
 
 #### Hardware:  
-[Dig-Uno : LED Booster Board](https://www.drzzs.com/shop/dig-uno-diy-rgb-led-controller-w-wled-preassembled/) - Quality design incorporating ESP32 and power management.
+[QuinLED-Dig boards](https://quinled.info/addressable-digital-leds/) - Quality design incorporating ESP32 and power management.

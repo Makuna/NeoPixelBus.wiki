@@ -59,7 +59,7 @@ Please read the [Adafruit NeoPixel Best Practices](https://learn.adafruit.com/ad
 * APA 106
 * SK6812
 * LC8812
-* TM1814 
+* TM1814, TM1914 
 * UCS8903 & UCS8904
 * SM168xx
 * DMX512

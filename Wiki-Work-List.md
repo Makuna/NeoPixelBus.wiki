@@ -5,3 +5,5 @@ This library has a ton of features; while a great amount of effort has been spen
 *  RP2040 support
 *  TLC59711 support
 *  WS2805 support
+*  WS2814
+*  HD108

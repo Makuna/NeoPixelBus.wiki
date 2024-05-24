@@ -7,3 +7,5 @@ This library has a ton of features; while a great amount of effort has been spen
 *  WS2805 support
 *  WS2814
 *  HD108
+*  ColorFeatures specifically calling out which color object they natively work with.
+

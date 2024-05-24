@@ -12,7 +12,7 @@ For quick questions and support:
 * Or jump on Gitter   
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Makuna/NeoPixelBus?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
-[Wiki Work List](https://github.com/Makuna/NeoPixelBus/wiki/Wiki-Work-List) - This library has a ton of features; while a great amount of effort has been spent on creating and maintaining this Wiki; it may become out of date in parts.  If you find something incorrect, update it or navigate to the work list page make a note of it.  
+[Wiki Work List](https://github.com/Makuna/NeoPixelBus/wiki/Wiki-Work-List) - This library has a ton of features; while a great amount of effort has been spent on creating and maintaining this Wiki; it may become out of date in parts.  If you find something incorrect, update it or navigate to the work list page and make a note of it.  
 
 # Overview
 This is an Arduino Library that supports sending out data to update a series of color "smart LEDs" commonly known as NeoPixels and/or DotStars.  

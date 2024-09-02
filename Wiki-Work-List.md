@@ -8,4 +8,8 @@ This library has a ton of features; while a great amount of effort has been spen
 *  WS2814
 *  HD108
 *  ColorFeatures specifically calling out which color object they natively work with.
+*  ESP32S3 LCD Parallel Support
+*  Generic Parallel Method Names
+*  ESP32 BitBang supports all IO pins
+*  3 or 4 Step Cadence 
 

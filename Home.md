@@ -22,6 +22,8 @@ This is an Arduino Library that supports sending out data to update a series of 
 [The API Reference](https://github.com/Makuna/NeoPixelBus/wiki/API-Reference) will just give you details of objects and methods available to you.
 
 ## Latest Features  
+### v2.8.2 (September 5th, 2024)
+bug fixes
 ### v2.8.1 (September 1st, 2024)
 [more information](https://github.com/Makuna/NeoPixelBus/discussions/833)
 ### v2.8.0 (April 28th, 2024)

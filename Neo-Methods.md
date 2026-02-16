@@ -21,6 +21,10 @@ And each of the above will often come in inverted versions that will invert the 
 * Neo**Ws2812xInverted**Method - (WS2812a, WS2812b, WS2812c, etc)  Inverted
 * Neo**Tx1812Inverted**Method - (TX1812) Inverted
 
+#### Note for ESP32
+
+By default NeoPixelBus on ESP32 uses a 3-step I2S cadence with a 33/66% duty cycle, which saves around 25% on memory consumption compared with the 4-step cadence. However, this default may not work reliably with LEDs that have tighter timing requirements, such as the WS2816B. We plan to take care of this automatically in future, but for now `#define NPB_CONF_4STEP_CADENCE` before the header import will switch the I2S cadence back to the older 4-step 75/25% approach.
+
 ### The platform specific named:  
 **"Neo\<insert platform\>\<insert hardware detail\>\<insert LED name\>Method"**  
 In most cases the above basic named methods should be all the methods you need to use for all platforms.  In a few cases, there are alternative methods that are useful to use on some platforms.  Here are just a few examples...    
